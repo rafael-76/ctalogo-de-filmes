@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineStream - Catálogo de Séries</title>
+    <!-- Importando o arquivo CSS separado -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Fonte moderna do Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="navbar">
+        <div class="logo">CINE<span>STREAM</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#" class="active">Início</a></li>
+                <li><a href="#catalogo">Séries</a></li>
+                <li><a href="#">Em Alta</a></li>
+                <li><a href="#">Minha Lista</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Banner Principal (Destaque) -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="badge-destaque">DESTAQUE DA SEMANA</span>
+            <h1>The Last of Us</h1>
+            <p>Vinte anos após a queda da civilização moderna, Joel é contratado para tirar Ellie de uma zona de quarentena opressiva. O que começa como um pequeno trabalho logo se torna uma jornada brutal e emocionante.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary">▶ Assistir Agora</button>
+                <button class="btn-secondary">+ Minha Lista</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção do Catálogo -->
+    <main id="catalogo" class="container">
+        <h2 class="section-title">Catálogo em Destaque</h2>
+
+        <div class="grid-catalogo">
+            
+            <!-- Card 1: Sobrenatural -->
+            <article class="card">
+                <div class="card-img-wrapper">
+                    <img src="https://static.wikia.nocookie.net/liberproeliis/images/1/1a/QuwrtFh.jpg/revision/latest?cb=20170124205805&path-prefix=pt-br">
+                    <span class="rating">★ 8.4</span>
+                </div>
+                <div class="card-info">
+                    <span class="genre">Terror • Fantasia • 15 Temporadas</span>
+                    <h3>Sobrenatural</h3>
+                    <p>Os irmãos Sam e Dean Winchester viajam pelos Estados Unidos caçando demônios, fantasmas, monstros e outras criaturas sobrenaturais.</p>
+                    <button class="btn-card">Ver Detalhes</button>
+                </div>
+            </article>
+
+            <!-- Card 2: The Walking Dead -->
+            <article class="card">
+                <div class="card-img-wrapper">
+                    <img src="https://m.media-amazon.com/images/M/MV5BNjA0ZDZiNmQtM2E2Ni00Y2UzLTgzYjktMzE2YzJhYzZhNzI4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="The Walking Dead">
+                    <span class="rating">★ 8.1</span>
+                </div>
+                <div class="card-info">
+                    <span class="genre">Drama • Pós-Apocalíptico • 11 Temporadas</span>
+                    <h3>The Walking Dead</h3>
+                    <p>O xerife Rick Grimes acorda de um coma e descobre que o mundo foi tomado por zumbis. Ele lidera um grupo de sobreviventes em busca de um lar seguro.</p>
+                    <button class="btn-card">Ver Detalhes</button>
+                </div>
+            </article>
+
+            <!-- Card 3: La Casa de Papel -->
+            <article class="card">
+                <div class="card-img-wrapper">
+                    <img src="https://br.web.img2.acsta.net/pictures/20/04/07/19/31/0195880.jpg" alt="La Casa de Papel">
+                    <span class="rating">★ 8.2</span>
+                </div>
+                <div class="card-info">
+                    <span class="genre">Ação • Suspense • 5 Temporadas</span>
+                    <h3>La Casa de Papel</h3>
+                    <p>Oito ladrões se trancam com reféns na Casa da Moeda da Espanha enquanto o gênio do crime, o Professor, manipula a polícia para realizar o maior roubo da história.</p>
+                    <button class="btn-card">Ver Detalhes</button>
+                </div>
+            </article>
+
+            <!-- Card 4: O Senhor dos Anéis: Os Anéis de Poder -->
+            <article class="card">
+                <div class="card-img-wrapper">
+                    <img src="https://m.media-amazon.com/images/M/MV5BNGI0OTA3OWMtOTVhZS00MzE1LTk5MTUtY2ZmNTgxMmMyNWVjXkEyXkFqcGc@._V1_.jpg" style="filter: hue-rotate(45deg);" alt="Os Anéis de Poder">
+                    <span class="rating">★ 7.0</span>
+                </div>
+                <div class="card-info">
+                    <span class="genre">Fantasia • Aventura • 2 Temporadas</span>
+                    <h3>Os Anéis de Poder</h3>
+                    <p>Ambientada milhares de anos antes dos eventos de O Hobbit, a série acompanha a forja dos grandes anéis e o ressurgimento do mal na Terra-média.</p>
+                    <button class="btn-card">Ver Detalhes</button>
+                </div>
+            </article>
+
+            <!-- Card 5: Impuros -->
+            <article class="card">
+                <div class="card-img-wrapper">
+                    <img src="https://thumb.wikimedia.org/wikipedia/pt/thumb/f/fb/Impuros_%28P%C3%B4ster%29.jpg/250px-Impuros_%28P%C3%B4ster%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" alt="Impuros">
+                    <span class="rating">★ 8.5</span>
+                </div>
+                <div class="card-info">
+                    <span class="genre">Drama • Crime • 5 Temporadas</span>
+                    <h3>Impuros</h3>
+                    <p>No Rio de Janeiro dos anos 90, Evandro do Dendê busca vingança pela morte do irmão e acaba se tornando um dos maiores chefes do narcotráfico.</p>
+                    <button class="btn-card">Ver Detalhes</button>
+                </div>
+            </article>
+
+            <!-- Card 6: Coração de Ferro (Ironheart) -->
+            <article class="card">
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=600&q=80" alt="Coração de Ferro">
+                    <span class="rating">★ 7.8</span>
+  
+            </article>
+
+            <!-- Card 7: Escolha Extra - The Last of Us -->
+            <article class="card">
+                <div class="card-img-wrapper">
+                    <img src="https://d2d7ho1ae66ldi.cloudfront.net/ArquivoNoticias/1d6b746b-909e-11ed-aa6e-9587410378a2/the-last-of-us-critica-review.jpgalt="The Last of Us">
+                    <span class="rating">★ 8.8</span>
+                </div>
+                <div class="card-info">
+                    <span class="genre">Drama • Sobrevivência • Extra</span>
+                    <h3>The Last of Us</h3>
+                    <p>Após uma pandemia global destruir a civilização, um sobrevivente endurecido assume a guarda de uma garota de 14 anos que pode ser a última esperança da humanidade.</p>
+                    <button class="btn-card">Ver Detalhes</button>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2026 CineStream Catálogo. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
